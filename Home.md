@@ -4,8 +4,7 @@ Between the Arduino and FPGA, multiple bits are exchanged through 2 digital pins
 are voltage regulated via two 4N35 optocouplers and 10K resistors. One of these links is a bit used to tell the Arduino a new bit has been 
 sent and can be read. The GPIO pin for this is called "sync" and the digital pin on the Arduino is labeled clkPin. The other link is used to 
 send each bit sequence. The sequences are comprised of 13 bits. the first four sent will always be 1 so the Arduino knows it can start 
-reading. The next 9 are comprised of 1 bit which sets the hundreds place of the position variable and then two 4 bit sequences which determine 
-the tens and one's place.
+reading. The next 10 are comprised of a bit which is redundant 1 bit which sets the hundreds place of the position variable and then two 4 bit sequences which determine the tens and one's place.
 
 The process of handling bits from the ps/2 board is handled by the Quartus PS/2 IP. The IP breaks down the data pin into ASCII which we 
 then parse for the keys we want to function in each piece of our FSM.
