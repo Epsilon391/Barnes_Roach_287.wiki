@@ -14,6 +14,6 @@ One of the largest problems this project has is the timing between the FPGA cloc
 clock speeds extremely close we had problems processing bits occasionally if the clock speed was too fast. To fix this and make the Arduino be 
 able to handle bits faster and with accuracy, we added our separate link between clkPin and sync.
 
-    In conclusion, this project seems extremely simple and the ideas behind it are. However with human error and a necessity for all three 
+In conclusion, this project seems extremely simple and the ideas behind it are. However with human error and a necessity for all three 
 systems to work in cohesion we put in approximately 49 man-hours. At the end of the project, we achieved a better understanding of how all of 
 these systems work and a better understanding of how two drastically different concepts can mesh for an overall more efficient result.
