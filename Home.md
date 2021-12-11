@@ -1,4 +1,4 @@
-### Items used:
+### ITEMS USED
 **_1x_** Cyclone IV E EP4CE115F29C7
 **_1x_** Arduino Nano
 **_2x_** 4N35 Optocoupler
@@ -6,7 +6,7 @@
 
 
 ### THE PROBLEM
-An Arduino Nano does not have the capacity to be connected to a PS/2 keyboard easily and process how its data is being sent. An FPGA, however, has the ability to quickly manipulate exact bits. We designed an SPI to send easy-to-understand signals from the FPGA to the Arduino. Using the FPGA to interface between the keyboard and Arduino better demonstrates how the bits are actually processed between the time a button on the keyboard is pressed and the Arduino reads and processes the bits it is sent before acting on them(????). In our case, the Arduino uses the bits to control the degree a 9g servo is set to (0 to 180). 
+An Arduino Nano does not have the capacity to be connected to a PS/2 keyboard easily and process how its data is being sent. An FPGA, however, has the ability to quickly manipulate exact bits. We designed an SPI to send easy-to-understand signals from the FPGA to the Arduino. This project does not take up much board space on the FPGA, as such most of the FPGA can still be used for any other purpose. In our case, the Arduino uses the bits to control the degree a 9g servo is set to (0 to 180). Since this leaves most of the FPGA this could be implemented into, for example, a game created using the VGA display. The game program could use the servo to display a value to the player.
 
 
 ### SPI INFO
