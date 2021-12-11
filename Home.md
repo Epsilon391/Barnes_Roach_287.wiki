@@ -5,7 +5,7 @@
 **_2x_** 10k resistors
 
 
-### GENERAL INFO
+### THE PROBLEM
 An Arduino Nano does not have the capacity to be connected to a PS/2 keyboard easily and process how its data is being sent. An FPGA, however, has the ability to quickly manipulate exact bits. We designed an SPI to send easy-to-understand signals from the FPGA to the Arduino. Using the FPGA to interface between the keyboard and Arduino better demonstrates how the bits are actually processed between the time a button on the keyboard is pressed and the Arduino reads and processes the bits it is sent before acting on them(????). In our case, the Arduino uses the bits to control the degree a 9g servo is set to (0 to 180). 
 
 
@@ -21,7 +21,7 @@ The first website contains a picture of the hex code chart, both contain informa
 https://sites.ualberta.ca/~delliott/ece492/appnotes/2015w/G5_PS2_Controller/Appnote%20-%20PS2%20Keyboard%20Interface.pdf
 
 
-### MAIN ISSUE
+### MAIN DIFFICULTY
 One of the largest problems we encountered during this project was the timing between the FPGA clock and the Arduino's clock. While we were able to get the clock speeds extremely close we had problems processing bits each time we attempted to quicken the clocks. To fix this and make the Arduino be 
 able to handle bits with greater speed and accuracy, we added our second link (between clkPin and sync).
 
