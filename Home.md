@@ -25,6 +25,12 @@ https://sites.ualberta.ca/~delliott/ece492/appnotes/2015w/G5_PS2_Controller/Appn
 One of the largest problems we encountered during this project was the timing between the FPGA clock and the Arduino's clock. While we were able to get the clock speeds extremely close we had problems processing bits each time we attempted to quicken the clocks. To fix this and make the Arduino be 
 able to handle bits with greater speed and accuracy, we added our second link (between clkPin and sync).
 
+### IMAGES
+![](https://drive.google.com/file/d/1o-xArr6Mb-PaN2KUYdg2t0HyXOHTxF_Q/view?usp=sharing)
+![](https://drive.google.com/file/d/19xtv0siCBZXvH-IB1UiERr9N0eWdr88U/view?usp=sharing)
+
+The first image shows the FPGA with the displays we used to test the keyboard input FSM/SPI.
+The second image shows the Arduino circuit hooked up to the FPGA. 
 
 ### CONCLUSION
 This project seems extremely simple and the ideas behind it are. However, with human error and a necessity for all three 
