@@ -28,7 +28,9 @@ able to handle bits with greater speed and accuracy, we added our second link (b
 ### IMAGES
 Image 1 shows the FPGA with the displays we used to test the keyboard input FSM/SPI.
 Image 2 shows the Arduino circuit hooked up to the FPGA. 
+
 ![Image 1](https://drive.google.com/file/d/19xtv0siCBZXvH-IB1UiERr9N0eWdr88U/view?usp=sharing)
+
 ![Image 2](https://drive.google.com/file/d/1o-xArr6Mb-PaN2KUYdg2t0HyXOHTxF_Q/view?usp=sharing)
 
 ### CONCLUSION
